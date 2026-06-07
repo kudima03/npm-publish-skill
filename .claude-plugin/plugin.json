@@ -1,0 +1,14 @@
+{
+  "name": "npm-publish-skill",
+  "version": "0.1.0",
+  "description": "Full npm publish workflow: change analysis, version suggestion, annotated tag push. package.json version stays at 0.0.0 — the git tag is the source of truth.",
+  "homepage": "https://github.com/kudima03/npm-publish-skill",
+  "repository": "https://github.com/kudima03/npm-publish-skill",
+  "license": "MIT",
+  "category": "productivity",
+  "keywords": ["npm", "nodejs", "publish", "release", "versioning", "package", "javascript", "typescript"],
+  "author": {
+    "name": "kudima03",
+    "email": "kudima03@gmail.com"
+  }
+}
